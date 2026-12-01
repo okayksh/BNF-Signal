@@ -4,34 +4,93 @@
   "name": "MRVL",
   "entry": 130.93,
   "entry_date": "2026-11-25",
-  "last_checked": "2026-11-27",
+  "last_checked": "2026-11-30",
   "stop": 117.8,
   "target_ema": 167.772,
   "target_2r": 157.19,
-  "days": 1,
-  "last_close": 140.54,
-  "ret_now": 7.34
+  "days": 2,
+  "last_close": 144.93,
+  "ret_now": 10.69
  },
  {
   "ticker": "SOXL",
   "name": "SOXL",
   "entry": 36.57,
   "entry_date": "2026-11-27",
-  "last_checked": "2026-11-27",
+  "last_checked": "2026-11-30",
   "stop": 24.61,
   "target_ema": 60.5821,
   "target_2r": 60.49,
-  "days": 0
+  "days": 1,
+  "last_close": 39.6,
+  "ret_now": 8.29
  },
  {
   "ticker": "CONL",
   "name": "CONL",
   "entry": 1.695,
   "entry_date": "2026-11-27",
-  "last_checked": "2026-11-27",
+  "last_checked": "2026-11-30",
   "stop": 1.32,
   "target_ema": 2.7001,
   "target_2r": 2.445,
+  "days": 1,
+  "last_close": 1.59,
+  "ret_now": -6.19
+ },
+ {
+  "ticker": "MU",
+  "name": "MU",
+  "entry": 690.46,
+  "entry_date": "2026-11-30",
+  "last_checked": "2026-11-30",
+  "stop": 548.13,
+  "target_ema": 747.5706,
+  "target_2r": 975.1201,
+  "days": 0
+ },
+ {
+  "ticker": "NVDA",
+  "name": "NVDA",
+  "entry": 152.55,
+  "entry_date": "2026-11-30",
+  "last_checked": "2026-11-30",
+  "stop": 124.5,
+  "target_ema": 171.634,
+  "target_2r": 208.65,
+  "days": 0
+ },
+ {
+  "ticker": "TECL",
+  "name": "TECL",
+  "entry": 115.21,
+  "entry_date": "2026-11-30",
+  "last_checked": "2026-11-30",
+  "stop": 88.11,
+  "target_ema": 140.2854,
+  "target_2r": 169.41,
+  "days": 0
+ },
+ {
+  "ticker": "FNGU",
+  "name": "FNGU",
+  "entry": 20.87,
+  "entry_date": "2026-11-30",
+  "last_checked": "2026-11-30",
+  "stop": 15.8,
+  "target_ema": 23.4648,
+  "target_2r": 31.01,
+  "days": 0
+ },
+ {
+  "ticker": "NVDL",
+  "name": "NVDL",
+  "entry": 14.07,
+  "entry_date": "2026-11-30",
+  "last_checked": "2026-11-30",
+  "stop": 10.045,
+  "target_ema": 20.163,
+  "target_2r": 22.12,
   "days": 0
  }
 ]
