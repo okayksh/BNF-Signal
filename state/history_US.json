@@ -1,5 +1,21 @@
 [
  {
+  "ticker": "MU",
+  "name": "MU",
+  "entry": 690.46,
+  "entry_date": "2026-11-30",
+  "last_checked": "2026-12-02",
+  "stop": 548.13,
+  "target_ema": 747.5706,
+  "target_2r": 975.1201,
+  "days": 2,
+  "last_close": 730.185,
+  "exit": 745.0979,
+  "exit_date": "2026-12-02",
+  "result": "🟢 익절(25EMA 도달)",
+  "ret": 7.91
+ },
+ {
   "ticker": "INTC",
   "name": "INTC",
   "entry": 54.67,
