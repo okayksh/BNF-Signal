@@ -1,1 +1,13 @@
-[]
+[
+ {
+  "ticker": "056730.KQ",
+  "name": "CNT85",
+  "entry": 597.0,
+  "entry_date": "2026-12-03",
+  "last_checked": "2026-12-03",
+  "stop": 449.0,
+  "target_ema": 757.3556,
+  "target_2r": 893.0,
+  "days": 0
+ }
+]
