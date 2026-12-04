@@ -9,8 +9,8 @@
   "target_ema": 60.5821,
   "target_2r": 60.49,
   "days": 4,
-  "last_close": 47.685,
-  "ret_now": 30.39
+  "last_close": 47.62,
+  "ret_now": 30.22
  },
  {
   "ticker": "NVDA",
@@ -35,8 +35,8 @@
   "target_ema": 140.2854,
   "target_2r": 169.41,
   "days": 3,
-  "last_close": 126.126,
-  "ret_now": 9.47
+  "last_close": 126.15,
+  "ret_now": 9.5
  },
  {
   "ticker": "FNGU",
@@ -48,8 +48,8 @@
   "target_ema": 23.4648,
   "target_2r": 31.01,
   "days": 3,
-  "last_close": 21.566,
-  "ret_now": 3.33
+  "last_close": 21.55,
+  "ret_now": 3.26
  },
  {
   "ticker": "NVDL",
