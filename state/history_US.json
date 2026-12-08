@@ -1,5 +1,22 @@
 [
  {
+  "ticker": "NVDL",
+  "name": "NVDL",
+  "entry": 14.07,
+  "entry_date": "2026-11-30",
+  "last_checked": "2026-12-07",
+  "stop": 10.045,
+  "target_ema": 20.163,
+  "target_2r": 22.12,
+  "days": 5,
+  "last_close": 10.26,
+  "ret_now": -17.7,
+  "exit": 10.045,
+  "exit_date": "2026-12-07",
+  "result": "🔴 손절",
+  "ret": -28.61
+ },
+ {
   "ticker": "CONL",
   "name": "CONL",
   "entry": 1.695,
