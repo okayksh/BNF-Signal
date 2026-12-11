@@ -1,5 +1,22 @@
 [
  {
+  "ticker": "TECL",
+  "name": "TECL",
+  "entry": 115.21,
+  "entry_date": "2026-11-30",
+  "last_checked": "2026-12-10",
+  "stop": 88.11,
+  "target_ema": 140.2854,
+  "target_2r": 169.41,
+  "days": 8,
+  "last_close": 78.01,
+  "ret_now": -3.19,
+  "exit": 88.11,
+  "exit_date": "2026-12-10",
+  "result": "🔴 손절",
+  "ret": -23.52
+ },
+ {
   "ticker": "NVDL",
   "name": "NVDL",
   "entry": 14.07,

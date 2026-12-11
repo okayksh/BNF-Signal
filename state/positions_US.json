@@ -4,51 +4,38 @@
   "name": "SOXL",
   "entry": 36.57,
   "entry_date": "2026-11-27",
-  "last_checked": "2026-12-09",
+  "last_checked": "2026-12-10",
   "stop": 24.61,
   "target_ema": 60.5821,
   "target_2r": 60.49,
-  "days": 8,
-  "last_close": 36.05,
-  "ret_now": -1.42
+  "days": 9,
+  "last_close": 30.56,
+  "ret_now": -16.43
  },
  {
   "ticker": "NVDA",
   "name": "NVDA",
   "entry": 152.55,
   "entry_date": "2026-11-30",
-  "last_checked": "2026-12-09",
+  "last_checked": "2026-12-10",
   "stop": 124.5,
   "target_ema": 171.634,
   "target_2r": 208.65,
-  "days": 7,
-  "last_close": 132.82,
-  "ret_now": -12.93
- },
- {
-  "ticker": "TECL",
-  "name": "TECL",
-  "entry": 115.21,
-  "entry_date": "2026-11-30",
-  "last_checked": "2026-12-09",
-  "stop": 88.11,
-  "target_ema": 140.2854,
-  "target_2r": 169.41,
-  "days": 7,
-  "last_close": 111.54,
-  "ret_now": -3.19
+  "days": 8,
+  "last_close": 125.57,
+  "ret_now": -17.69
  },
  {
   "ticker": "FNGU",
   "name": "FNGU",
   "entry": 20.87,
   "entry_date": "2026-11-30",
-  "last_checked": "2026-12-09",
+  "last_checked": "2026-12-10",
   "stop": 15.8,
   "target_ema": 23.4648,
   "target_2r": 31.01,
-  "days": 7,
-  "last_close": 20.38,
-  "ret_now": -2.35
+  "days": 8,
+  "last_close": 18.87,
+  "ret_now": -9.58
  }
 ]
