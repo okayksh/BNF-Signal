@@ -1,5 +1,22 @@
 [
  {
+  "ticker": "NVDA",
+  "name": "NVDA",
+  "entry": 152.55,
+  "entry_date": "2026-11-30",
+  "last_checked": "2026-12-11",
+  "stop": 124.5,
+  "target_ema": 171.634,
+  "target_2r": 208.65,
+  "days": 9,
+  "last_close": 127.53,
+  "ret_now": -17.69,
+  "exit": 124.5,
+  "exit_date": "2026-12-11",
+  "result": "🔴 손절",
+  "ret": -18.39
+ },
+ {
   "ticker": "TECL",
   "name": "TECL",
   "entry": 115.21,
