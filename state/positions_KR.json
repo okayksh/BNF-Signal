@@ -4,10 +4,23 @@
   "name": "CNT85",
   "entry": 597.0,
   "entry_date": "2026-12-03",
-  "last_checked": "2026-12-03",
+  "last_checked": "2026-12-16",
   "stop": 449.0,
   "target_ema": 757.3556,
   "target_2r": 893.0,
+  "days": 9,
+  "last_close": 596.0,
+  "ret_now": -0.17
+ },
+ {
+  "ticker": "083790.KQ",
+  "name": "CG인바이츠",
+  "entry": 345.0,
+  "entry_date": "2026-12-16",
+  "last_checked": "2026-12-16",
+  "stop": 313.0,
+  "target_ema": 500.9108,
+  "target_2r": 409.0,
   "days": 0
  }
 ]
