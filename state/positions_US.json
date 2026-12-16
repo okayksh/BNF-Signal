@@ -4,25 +4,25 @@
   "name": "SOXL",
   "entry": 36.57,
   "entry_date": "2026-11-27",
-  "last_checked": "2026-12-15",
+  "last_checked": "2026-12-14",
   "stop": 24.61,
   "target_ema": 60.5821,
   "target_2r": 60.49,
   "days": 12,
-  "last_close": 31.03,
-  "ret_now": -15.15
+  "last_close": 30.71,
+  "ret_now": -16.02
  },
  {
   "ticker": "FNGU",
   "name": "FNGU",
   "entry": 20.87,
   "entry_date": "2026-11-30",
-  "last_checked": "2026-12-15",
+  "last_checked": "2026-12-14",
   "stop": 15.8,
   "target_ema": 23.4648,
   "target_2r": 31.01,
   "days": 11,
-  "last_close": 19.13,
-  "ret_now": -8.34
+  "last_close": 18.95,
+  "ret_now": -9.2
  }
 ]
