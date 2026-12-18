@@ -1,28 +1,13 @@
 [
  {
-  "ticker": "SOXL",
-  "name": "SOXL",
-  "entry": 36.57,
-  "entry_date": "2026-11-27",
-  "last_checked": "2026-12-15",
-  "stop": 24.61,
-  "target_ema": 60.5821,
-  "target_2r": 60.49,
-  "days": 13,
-  "last_close": 30.14,
-  "ret_now": -17.58
- },
- {
-  "ticker": "FNGU",
-  "name": "FNGU",
-  "entry": 20.87,
-  "entry_date": "2026-11-30",
-  "last_checked": "2026-12-15",
-  "stop": 15.8,
-  "target_ema": 23.4648,
-  "target_2r": 31.01,
-  "days": 12,
-  "last_close": 18.53,
-  "ret_now": -11.21
+  "ticker": "BITX",
+  "name": "BITX",
+  "entry": 5.41,
+  "entry_date": "2026-12-17",
+  "last_checked": "2026-12-17",
+  "stop": 4.59,
+  "target_ema": 8.457,
+  "target_2r": 7.05,
+  "days": 0
  }
 ]
