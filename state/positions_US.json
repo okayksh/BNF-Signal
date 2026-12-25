@@ -4,12 +4,12 @@
   "name": "BITX",
   "entry": 5.41,
   "entry_date": "2026-12-17",
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-23",
   "stop": 4.59,
   "target_ema": 8.457,
   "target_2r": 7.05,
-  "days": 3,
-  "last_close": 5.61,
-  "ret_now": 3.7
+  "days": 4,
+  "last_close": 5.64,
+  "ret_now": 4.25
  }
 ]
